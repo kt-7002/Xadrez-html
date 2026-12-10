@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xadrez em JavaScript — Material de Aula</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">Aula de JavaScript · Matrizes na prática</div>
+  <h1>Xadrez com Matriz 8x8</h1>
+  <p>O tabuleiro inteiro é representado por um único array bidimensional (matriz) em JavaScript. Cada jogada é, no fundo, apenas ler e escrever posições dessa matriz — <code style="font-family:'JetBrains Mono',monospace;color:var(--latao-claro)">tabuleiro[linha][coluna]</code>.</p>
+</header>
+
+<div class="mesa">
+
+  <div class="coluna-tabuleiro">
+    <div class="painel-status">
+      <div class="turno">
+        <span class="bolinha-turno" id="bolinha-turno"></span>
+        <span id="texto-turno">Vez das Brancas</span>
+      </div>
+      <div id="mensagem-status"></div>
+    </div>
+
+    <div class="tabuleiro-wrap">
+      <div class="grade-coordenadas">
+        <div class="canto"></div>
+        <div class="numeros-coluna" id="numeros-coluna"></div>
+        <div class="numeros-linha" id="numeros-linha"></div>
+        <div id="tabuleiro"></div>
+      </div>
+    </div>
+
+    <button class="reiniciar" id="btn-reiniciar">Reiniciar partida</button>
+  </div>
+
+</div>
+
+<footer>CRTL+PLAY</footer>
+
+<!-- movimentos.js precisa vir ANTES de script.js: script.js usa a
+     função movimentosPseudoLegais(), que é definida em movimentos.js -->
+<script src="movimentos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
